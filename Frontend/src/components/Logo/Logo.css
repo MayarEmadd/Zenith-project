@@ -1,0 +1,66 @@
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.logo-icon {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-layer {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--accent-emerald);
+  transform: rotate(45deg);
+  transition: var(--transition-normal);
+}
+
+.layer-1 {
+  background: var(--accent-emerald);
+  top: 4px;
+  left: 4px;
+  opacity: 0.9;
+  z-index: 3;
+  box-shadow: var(--shadow-glow);
+}
+
+.layer-2 {
+  background: var(--accent-blue);
+  top: 8px;
+  left: 8px;
+  opacity: 0.7;
+  z-index: 2;
+}
+
+.layer-3 {
+  background: var(--accent-indigo);
+  top: 12px;
+  left: 12px;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.logo-container:hover .layer-1 {
+  transform: rotate(45deg) translate(-2px, -2px);
+}
+
+.logo-container:hover .layer-3 {
+  transform: rotate(45deg) translate(2px, 2px);
+}
+
+.logo-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  letter-spacing: 0.5px;
+}

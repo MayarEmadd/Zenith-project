@@ -1,0 +1,131 @@
+.my-tasks-page {
+  padding: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tasks-loading {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: var(--accent-emerald);
+}
+
+.tasks-list {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-radius: 16px;
+  transition: var(--transition-normal);
+}
+
+.task-item:hover {
+  transform: translateX(8px);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--accent-emerald-light);
+}
+
+.task-item-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-dot.toDo { background: var(--text-muted); }
+.status-dot.doing { background: var(--warning); }
+.status-dot.done { background: var(--accent-emerald); }
+
+.task-item-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.task-item-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  max-width: 400px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.task-item-meta {
+  display: flex;
+  gap: 12px;
+}
+
+.priority-badge, .deadline-badge, .comments-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.4);
+}
+
+.priority-badge.high { color: var(--error); background: rgba(239, 68, 68, 0.1); }
+.priority-badge.medium { color: var(--warning); background: rgba(245, 158, 11, 0.1); }
+.priority-badge.low { color: var(--accent-blue); background: rgba(59, 130, 246, 0.1); }
+
+.task-board-name {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.empty-state {
+  padding: 80px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-muted);
+}
+
+.empty-state h3 {
+  color: var(--text-primary);
+  font-size: 1.5rem;
+}
+
+.mini-avatar {
+  background: linear-gradient(135deg, var(--accent-emerald), var(--accent-blue));
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.75rem;
+  box-shadow: 0 0 0 2px var(--bg-primary); /* For overlap effect */
+}
